@@ -1,0 +1,2 @@
+Q1. count the number of lines and wrods in a given text file
+Q2. Count the number of consonants and vowels in a text file
